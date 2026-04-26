@@ -40,6 +40,7 @@ Proper fullstack dev and AI Native Engineer — I build backend-heavy systems, w
 ![Pawn](https://img.shields.io/badge/Pawn-SA--MP-1a1a2e?style=flat)
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
 **Frameworks & Runtime**
 
@@ -93,7 +94,7 @@ I explore GTA SA at the file and script level for SA-MP breakthroughs:
 
 
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AhmadYGG&show_icons=true&theme=github_dark&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AhmadYGG&show_icons=true&theme=github_dark&hide_border=true&cache_seconds=1800)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AhmadYGG&layout=compact&theme=github_dark&hide_border=true)
 
 
