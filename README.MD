@@ -9,8 +9,8 @@
 *Building Noverra Roleplay — a dual-universe SAMP experience*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mhdaziz.vercel.app-000000?style=flat&logo=vercel&logoColor=white)](https://mhdaziz.vercel.app)
-[![GitHub followers](https://img.shields.io/github/followers/username?style=flat&color=0D1117&labelColor=161B22)](https://github.com/username)
-[![Profile views](https://komarev.com/ghpvc/?username=username&color=0D1117&style=flat)](https://github.com/username)
+[![GitHub followers](https://img.shields.io/github/followers/username?style=flat&color=0D1117&labelColor=161B22)](https://github.com/AhmadYGG)
+[![Profile views](https://komarev.com/ghpvc/?username=username&color=0D1117&style=flat)](https://github.com/AhmadYGG)
 
 
 
